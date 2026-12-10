@@ -156,7 +156,7 @@ with requests.get("http://127.0.0.1:18080/api/events/stream", stream=True) as re
 欢迎通过以下方式联系我们（请注明来意：`GitHub + 个微网关`）：
 
 - **GitHub Issues**：欢迎提交功能建议与场景交流
-- **Telegram 交流群 / 体验获取**：[点击加入 WeChat Local API Telegram 交流群](https://t.me/+yEgMzka18jYwNjk1)（`https://t.me/+yEgMzka18jYwNjk1`）
+- **Telegram 联系 / 体验获取**：[点击联系 @qianmosoft](https://t.me/qianmosoft)（`https://t.me/qianmosoft`）
 
 ---
 
