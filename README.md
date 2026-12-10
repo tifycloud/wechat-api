@@ -140,12 +140,6 @@ with requests.get("http://127.0.0.1:18080/api/events/stream", stream=True) as re
 
 ---
 
-## 🔗 关联项目
-
-- 👉 **需要企业微信（WeCom 5.0.13.6018）外部群 SOP 与 6 语言插件 SDK？** 请移步姐妹项目：**[tifycloud/wecom-api](https://github.com/tifycloud/wecom-api)**
-
----
-
 ## 📩 获取体验与商务合作
 
 本项目仓库仅展示标准化接口能力与接入示例，如需获取：
