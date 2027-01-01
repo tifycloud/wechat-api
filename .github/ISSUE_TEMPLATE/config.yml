@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: 私密留下联系方式（推荐）
+    url: https://bcn2o817u8b9.feishu.cn/share/base/form/shrcnDAmju133x5orURCSRkbudf
+    about: 无需登录，支持邮箱 / 手机号 / 微信 / QQ / Telegram，提交结果仅站长本人可见
   - name: Telegram 直接联系
     url: https://t.me/qianmosoft
     about: 能够使用 Telegram 的话，点这里直接私聊 @qianmosoft 更快

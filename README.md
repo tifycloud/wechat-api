@@ -37,7 +37,7 @@
 想了解具体功能或演示效果，可以联系：
 
 - **Telegram**：[@qianmosoft](https://t.me/qianmosoft)
-- **无法使用 Telegram？**：[点这里提交联系方式（Issue 留言）](https://github.com/tifycloud/wechat-api/issues/new?template=contact.yml)（看到会尽快联系）
+- **无法使用 Telegram？**：[点这里私密留下联系方式](https://bcn2o817u8b9.feishu.cn/share/base/form/shrcnDAmju133x5orURCSRkbudf)（支持邮箱 / 手机号 / 微信 / QQ / TG，仅本人可见）
 
 ---
 
