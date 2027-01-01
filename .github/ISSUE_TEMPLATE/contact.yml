@@ -1,0 +1,40 @@
+name: 留个联系方式
+description: 加不到 Telegram 可以在这里留言，看到会尽快联系你
+title: "[联系] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢关注！如果加不到 Telegram（[@qianmosoft](https://t.me/qianmosoft)），可以在下方留下你的联系方式。
+
+        > **隐私提示**：GitHub Issue 为公开页面，建议不要填写敏感个人隐私信息（微信/QQ/邮箱等可自行决定填写方式，如加空格防采集）。
+
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 想了解的版本
+      options:
+        - PC 版（4.2.1）
+        - iPad 协议版（8.0.81）
+        - 两个都想了解
+        - 暂时不确定，先咨询一下
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: 你的联系方式
+      description: 微信 / QQ / 邮箱 / Telegram 等均可
+      placeholder: 例如：vx: your_id 或 email@example.com
+    validations:
+      required: true
+
+  - type: textarea
+    id: note
+    attributes:
+      label: 备注（选填）
+      description: 可以简单说下你的使用场景或想了解的功能
+      placeholder: 例如：想了解一下消息回调或朋友圈/视频号功能
+    validations:
+      required: false
